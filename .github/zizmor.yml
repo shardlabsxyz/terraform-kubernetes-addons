@@ -1,4 +1,1 @@
-rules:
-  dangerous-triggers:
-    ignore:
-      - pr-title.yml
+rules: {}
