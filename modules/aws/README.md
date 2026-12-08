@@ -29,9 +29,9 @@ The generated docs below intentionally use the Terraform view of the module.
 | Name | Source | Version |
 | ---- | ------ | ------- |
 | <a name="module_aws_kms"></a> [aws\_kms](#module\_aws\_kms) | terraform-aws-modules/kms/aws | ~> 4.0 |
-| <a name="module_deepmerge_addons_final"></a> [deepmerge\_addons\_final](#module\_deepmerge\_addons\_final) | invicton-labs/deepmerge/null | 0.1.6 |
-| <a name="module_deepmerge_addons_intermediate"></a> [deepmerge\_addons\_intermediate](#module\_deepmerge\_addons\_intermediate) | invicton-labs/deepmerge/null | 0.1.6 |
-| <a name="module_deepmerges"></a> [deepmerges](#module\_deepmerges) | invicton-labs/deepmerge/null | 0.1.6 |
+| <a name="module_deepmerge_addons_final"></a> [deepmerge\_addons\_final](#module\_deepmerge\_addons\_final) | invicton-labs/deepmerge/null | 0.2.0 |
+| <a name="module_deepmerge_addons_intermediate"></a> [deepmerge\_addons\_intermediate](#module\_deepmerge\_addons\_intermediate) | invicton-labs/deepmerge/null | 0.2.0 |
+| <a name="module_deepmerges"></a> [deepmerges](#module\_deepmerges) | invicton-labs/deepmerge/null | 0.2.0 |
 | <a name="module_irsa"></a> [irsa](#module\_irsa) | terraform-aws-modules/iam/aws//modules/iam-role-for-service-accounts | ~> 6.0 |
 | <a name="module_pod_identities"></a> [pod\_identities](#module\_pod\_identities) | terraform-aws-modules/eks-pod-identity/aws | ~> 2.0 |
 

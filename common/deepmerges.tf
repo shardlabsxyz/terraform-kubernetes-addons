@@ -16,7 +16,7 @@ locals {
 
 module "deepmerge_addons_intermediate" {
   source  = "invicton-labs/deepmerge/null"
-  version = "0.1.6" # pin a version you trust
+  version = "0.2.0" # pin a version you trust
 
   for_each = local.addon_names_intermediate
 
@@ -31,7 +31,7 @@ module "deepmerge_addons_intermediate" {
 
 module "deepmerge_addons_final" {
   source  = "invicton-labs/deepmerge/null"
-  version = "0.1.6"
+  version = "0.2.0"
 
   for_each = local.addon_names_final
 
@@ -46,7 +46,7 @@ module "deepmerge_addons_final" {
 module "deepmerges" {
   for_each = local.deepmerges
   source   = "invicton-labs/deepmerge/null"
-  version  = "0.1.6"
+  version  = "0.2.0"
 
   maps = each.value.maps
 }
