@@ -33,7 +33,7 @@ dependencies:
     version: v0.16.1
     repository: https://charts.jetstack.io
   - name: cilium
-    version: 1.20.5
+    version: 1.20.6
     repository: https://helm.cilium.io/
   - name: cluster-autoscaler
     version: 9.61.0
